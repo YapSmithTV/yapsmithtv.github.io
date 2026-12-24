@@ -1,0 +1,69 @@
+/* YapSmith public pages. No external fonts, images or scripts. */
+:root {
+  --ground: #e9eef6;
+  --sheet: #ffffff;
+  --ink: #15233f;
+  --quiet: #4a5a78;
+  --steel: #234a96;
+  --caption: #ffd21f;
+  --display: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Nunito", "Segoe UI", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 1.0625rem/1.6 var(--body); }
+a { color: var(--steel); text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--steel); outline-offset: 3px; border-radius: 3px; }
+h1, h2 { font-family: var(--display); font-weight: 800; line-height: 1.12; letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 8vw, 4rem); margin: 0 0 1.25rem; }
+h2 { font-size: clamp(1.45rem, 4.5vw, 1.9rem); margin: 0 0 0.75rem; }
+h3 { font-size: 1.0625rem; line-height: 1.4; margin: 1.5rem 0 0.25rem; }
+p { margin: 0 0 1rem; }
+ul, ol { margin: 0 0 1rem; padding-left: 1.3rem; }
+li { margin-bottom: 0.45rem; }
+
+.wrap { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1.5rem; padding: 1rem 0; }
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; color: var(--ink); font: 800 1.3rem/1 var(--display); text-decoration: none; }
+.brand svg { width: 2.1rem; height: 2.1rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.links [aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
+
+/* Home */
+.hero { display: grid; gap: 2.5rem; align-items: center; padding: 2rem 0 4rem; }
+.hero p { max-width: 34rem; font-size: 1.1875rem; }
+.short { position: relative; justify-self: center; width: min(15.5rem, 70vw); aspect-ratio: 9 / 16; border-radius: 1.5rem; overflow: hidden; background: #1b3a78; }
+.short svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.short p { position: absolute; inset: auto 0 17%; margin: 0; padding: 0 1rem; color: #fff; font: 800 1.6rem/1.15 var(--display); text-align: center; text-shadow: 0 2px 0 #0c1c3d; }
+.short mark { background: none; color: var(--caption); }
+.band { background: var(--sheet); padding: 3.5rem 0; }
+.band + .band { padding-top: 0; }
+.steps { max-width: 44rem; }
+.steps li { padding-left: 0.4rem; margin-bottom: 0.9rem; }
+.steps li::marker { color: var(--steel); font: 800 1.15rem var(--display); }
+.prose > * { max-width: 44rem; }
+.closing { padding: 3.5rem 0; }
+
+/* Privacy and terms */
+.doc { padding: 2rem 0 4rem; }
+.doc > * { max-width: 44rem; }
+.doc h1 { font-size: clamp(2.1rem, 7vw, 3rem); margin-bottom: 0.5rem; }
+.doc h2 { margin-top: 2.75rem; scroll-margin-top: 1rem; }
+.date { color: var(--quiet); }
+.short-version { margin: 2rem 0; padding: 1.25rem 1.4rem 0.4rem; background: var(--sheet); border-left: 0.4rem solid var(--caption); }
+.short-version h2 { margin: 0 0 0.6rem; font-size: 1.25rem; }
+dl { margin: 0 0 1rem; }
+dt { font-weight: 700; margin-top: 1rem; overflow-wrap: anywhere; }
+dd { margin: 0.15rem 0 0; }
+
+footer { background: var(--ink); color: #dfe7f5; padding: 2rem 0; }
+footer p { margin: 0; max-width: 44rem; }
+footer .links { margin-bottom: 0.75rem; }
+footer a, footer .links [aria-current] { color: #fff; }
+footer :focus-visible { outline-color: var(--caption); }
+
+@media (min-width: 52rem) {
+  .hero { grid-template-columns: 1.5fr 1fr; padding: 3rem 0 5rem; }
+}
