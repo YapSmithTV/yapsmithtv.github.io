@@ -20,7 +20,7 @@
   </header>
   <main class="wrap doc">
     <h1>Privacy policy</h1>
-    <p class="date">Last updated 23 December 2026</p>
+    <p class="date">Last updated 24 December 2026</p>
 
     <section class="short-version">
       <h2>The short version</h2>
@@ -41,12 +41,14 @@
       <dt>Upload videos (youtube.upload)</dt>
       <dd>Sends the finished video file with its title, description, tags, category, privacy setting, optional publish time and AI label.</dd>
       <dt>View the YouTube account (youtube.readonly)</dt>
-      <dd>Reads the status of the app’s own uploads and the channel’s subscriber count.</dd>
+      <dd>Reads the status of the app’s own uploads, such as the privacy setting and publish time, and the channel’s subscriber count.</dd>
       <dt>View YouTube Analytics reports (yt-analytics.readonly)</dt>
       <dd>Reads daily numbers for the channel and its videos: views, engaged views, likes, comments, shares, watch time, average percentage watched, and subscribers gained and lost.</dd>
+      <dt>Manage the YouTube account (youtube.force-ssl)</dt>
+      <dd>Sets, changes or cancels the publish time of videos the app uploaded. YouTube takes this as one status update, so the app also sends the video’s other status settings again, such as private and the AI label. Google’s permission is wider than that: it also covers editing and deleting videos, ratings, comments and captions. The app uses it for nothing else: it does not delete videos, change titles or descriptions, or touch ratings, comments or captions.</dd>
     </dl>
     <p>These are totals. The app does not request the names or profiles of viewers or subscribers, and it does not read comment text.</p>
-    <p>The app also reads public YouTube information that needs no account permission: the titles, video IDs and view counts of popular videos in the education and science categories, and roughly how many recent short videos exist on a topic. It uses this to choose what to explain next.</p>
+    <p>The app also reads public YouTube information that needs no account permission: the titles, video IDs and view counts of popular videos in the education and science categories, and roughly how many recent short videos exist on a topic. It uses this to choose what to explain next, and looks the chosen titles up on Wikipedia to find facts.</p>
     <p>YapSmith’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
     <h2 id="tiktok">TikTok data</h2>
@@ -64,23 +66,24 @@
     <h2 id="use">How the data is used</h2>
     <ul>
       <li>To upload the channel’s videos and confirm that they arrived correctly.</li>
+      <li>To set, change or cancel the time a video is published, and check that YouTube has the same time.</li>
       <li>To show the operator how the channel and its videos are doing.</li>
       <li>To choose topics, using the public information described above.</li>
     </ul>
     <p>YouTube and TikTok data is not used to train AI models. Titles from public lists can become the topic an AI model writes a script about.</p>
 
     <h2 id="sharing">Who else sees it</h2>
-    <p>The app runs on equipment the operator controls. The app can send the operator a weekly summary of channel totals, such as views and subscribers, in a private Discord channel, so Discord processes that message. The video files and their descriptions go to YouTube and TikTok, because publishing them is the point of the app.</p>
+    <p>The app runs on equipment the operator controls. The app can send the operator a weekly summary of channel totals, such as views and subscribers, in a private Discord channel, so Discord processes that message. It can also send the operator short alerts about a video or the account, which can include the video’s ID, title, publish time and status on YouTube or TikTok, or say that an account needs attention. If an alert goes to a phone, the phone’s notification service delivers it. The video files and their descriptions go to YouTube and TikTok, because publishing them is the point of the app.</p>
     <p>Nothing else from the connected accounts is passed on. The data is not sold, used for advertising or given to data brokers.</p>
 
     <h2 id="storage">What is stored, and for how long</h2>
     <dl>
       <dt>Sign-in tokens</dt>
-      <dd>Google and TikTok give the app a token instead of a password. The app keeps it in a private file on the operator’s equipment until access is withdrawn or the token is replaced. The app never sees the account password.</dd>
+      <dd>Google and TikTok give the app a token instead of a password. It is kept in private storage on the operator’s equipment until access is withdrawn or the token is replaced. The app never sees the account password.</dd>
       <dt>Channel statistics and upload records</dt>
-      <dd>Daily totals, video IDs and upload status stay in the app’s database while the account is connected, so that one month can be compared with another. They are removed on request or when access is withdrawn.</dd>
+      <dd>Daily totals, video IDs, upload status and publish times stay in the app’s database while the account is connected, so that one month can be compared with another. They are removed on request or when access is withdrawn.</dd>
       <dt>Public topic information</dt>
-      <dd>Titles, video IDs, links, view counts and search totals from public lists are deleted from the app’s run history automatically, no later than 30 days after the app read them.</dd>
+      <dd>Titles, video IDs, links, view counts and search totals read from YouTube’s public lists and searches are deleted from the app’s run history automatically, no later than 30 days after the app read them.</dd>
     </dl>
     <p>Data moves between the app, Google and TikTok over encrypted (HTTPS) connections.</p>
 
