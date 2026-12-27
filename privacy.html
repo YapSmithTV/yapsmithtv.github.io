@@ -20,7 +20,7 @@
   </header>
   <main class="wrap doc">
     <h1>Privacy policy</h1>
-    <p class="date">Last updated 24 December 2026</p>
+    <p class="date">Last updated 26 December 2026</p>
 
     <section class="short-version">
       <h2>The short version</h2>
@@ -39,13 +39,13 @@
     <p>The operator signs in with Google and grants these permissions:</p>
     <dl>
       <dt>Upload videos (youtube.upload)</dt>
-      <dd>Sends the finished video file with its title, description, tags, category, privacy setting, optional publish time and AI label.</dd>
+      <dd>Sends the finished video file with its title, description, tags, category, privacy setting, optional publish time, AI label and the statement that the video is not made for kids.</dd>
       <dt>View the YouTube account (youtube.readonly)</dt>
       <dd>Reads the status of the app’s own uploads, such as the privacy setting and publish time, and the channel’s subscriber count.</dd>
       <dt>View YouTube Analytics reports (yt-analytics.readonly)</dt>
       <dd>Reads daily numbers for the channel and its videos: views, engaged views, likes, comments, shares, watch time, average percentage watched, and subscribers gained and lost.</dd>
       <dt>Manage the YouTube account (youtube.force-ssl)</dt>
-      <dd>Sets, changes or cancels the publish time of videos the app uploaded. YouTube takes this as one status update, so the app also sends the video’s other status settings again, such as private and the AI label. Google’s permission is wider than that: it also covers editing and deleting videos, ratings, comments and captions. The app uses it for nothing else: it does not delete videos, change titles or descriptions, or touch ratings, comments or captions.</dd>
+      <dd>Sets, changes or cancels the publish time of videos the app uploaded. YouTube takes this as one status update, so the app also sends the video’s other status settings again, such as private, the AI label and “not made for kids”. Google’s permission is wider than that: it also covers editing and deleting videos, ratings, comments and captions. The app uses it for nothing else: it does not delete videos, change titles or descriptions, or touch ratings, comments or captions.</dd>
     </dl>
     <p>These are totals. The app does not request the names or profiles of viewers or subscribers, and it does not read comment text.</p>
     <p>The app also reads public YouTube information that needs no account permission: the titles, video IDs and view counts of popular videos in the education and science categories, and roughly how many recent short videos exist on a topic. It uses this to choose what to explain next, and looks the chosen titles up on Wikipedia to find facts.</p>
@@ -57,9 +57,9 @@
       <dt>Basic profile (user.info.basic)</dt>
       <dd>Part of signing in with TikTok. The app does not save the profile.</dd>
       <dt>Upload drafts and publish posts (video.upload, video.publish)</dt>
-      <dd>Sends the video file to the account, and checks whether the upload worked. For a direct post it also sends the caption and privacy setting, and first asks TikTok which privacy settings the account allows. TikTok’s answer can include the account’s name and picture, which the app does not save.</dd>
+      <dd>Sends the video file to the account, and checks whether the upload worked. A draft is sent without a caption or settings: the operator adds them in TikTok. For a direct post the app also sends the caption, the privacy setting, the AI label and whether duets, comments and stitches are allowed. It first asks TikTok which privacy settings the account allows. TikTok’s answer also includes the account’s name and picture, which the app does not save.</dd>
       <dt>List the account’s videos (video.list)</dt>
-      <dd>Reads the ID, title, creation time and the view, like, comment and share counts of the account’s own videos. The app saves the counts for videos it posted.</dd>
+      <dd>Reads the ID, title, creation time and the view, like, comment and share counts of the account’s own public videos. The app saves the counts for videos it posted.</dd>
     </dl>
     <p>TikTok’s own handling of information is described in the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.</p>
 
@@ -79,9 +79,9 @@
     <h2 id="storage">What is stored, and for how long</h2>
     <dl>
       <dt>Sign-in tokens</dt>
-      <dd>Google and TikTok give the app a token instead of a password. It is kept in private storage on the operator’s equipment until access is withdrawn or the token is replaced. The app never sees the account password.</dd>
+      <dd>Google and TikTok give the app a token instead of a password. It is kept in private storage on the operator’s equipment. The app replaces it when TikTok issues a new one, but it does not delete it: the operator deletes it by hand, on request or after access is withdrawn. The app never sees the account password.</dd>
       <dt>Channel statistics and upload records</dt>
-      <dd>Daily totals, video IDs, upload status and publish times stay in the app’s database while the account is connected, so that one month can be compared with another. They are removed on request or when access is withdrawn.</dd>
+      <dd>Daily totals, video IDs, upload status and publish times stay in the app’s database while the account is connected, so that one month can be compared with another. The app does not delete them by itself: the operator does it by hand, on request or after access is withdrawn.</dd>
       <dt>Public topic information</dt>
       <dd>Titles, video IDs, links, view counts and search totals read from YouTube’s public lists and searches are deleted from the app’s run history automatically, no later than 30 days after the app read them.</dd>
     </dl>
@@ -91,9 +91,9 @@
     <p>The account owner can withdraw the app’s access at any time:</p>
     <ul>
       <li>Google and YouTube: open the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>, choose YapSmith and remove its access.</li>
-      <li>TikTok: in the TikTok app, open the security and permissions settings, find the list of connected apps and remove YapSmith.</li>
+      <li>TikTok: in the TikTok app, open Profile, then the Menu button, Settings and privacy, Security &amp; permissions, and Apps and services permissions. Choose YapSmith and tap Remove access.</li>
     </ul>
-    <p>To have stored data deleted, write to the <a href="#contact">contact address</a>. The operator deletes it by hand within 7 days of the request. If access is withdrawn without a request, the operator deletes the related data within 30 days. Copies in backups go when newer backups replace them.</p>
+    <p>Withdrawing access stops the app from reading from or posting to that account. It does not delete what is already stored, and a publish time already set on YouTube still takes effect. To have stored data deleted, write to the <a href="#contact">contact address</a>. The operator deletes it by hand, sign-in token included, within 7 days of the request. If access is withdrawn without a request, the operator deletes the token and the related data by hand within 30 days. Copies in backups go when newer backups replace them.</p>
     <p>Deleting data from the app does not delete anything on YouTube or TikTok. Videos and statistics there are managed in those services.</p>
 
     <h2 id="website">This website</h2>
